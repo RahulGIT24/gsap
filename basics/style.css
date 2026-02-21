@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background: #000;
+}
+
+#box{
+    height: 300px;
+    width: 300px;
+    background: crimson;
+}
+
+#box1{
+    height: 300px;
+    width: 300px;
+    background: lightgrey;
+}
+#box2{
+    height: 300px;
+    width: 300px;
+    background: red;
+}
+#box3{
+    height: 300px;
+    width: 300px;
+    background: blue;
+}
+#box4{
+    height: 300px;
+    width: 300px;
+    background: pink;
+}
+
+h1{
+    color: white;
+}
