@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+section{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 50px;
+}
+
+.part2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:70px
+}
+
+nav h1{
+    font-size: 50px;
+}
+nav h4{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+nav button{
+    padding: 22px 40px;
+    background: transparent;
+    font-size: 25px;
+    border-radius: 5px;
+    border:1px solid black;
+    font-weight: 600;
+}
